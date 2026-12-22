@@ -175,7 +175,7 @@ footer{margin:56px 0 44px;padding-top:22px;border-top:1px solid var(--line);colo
 <div class="card">
 <h3>How it is built</h3>
 <p>The pipeline generates a year of synthetic orders, loads them into a star schema in SQLite, and builds the KPI tables in SQL. Ten checks run on the data before anything is published, including one that reconciles revenue between the raw table and the fact table. If a check fails, the pipeline stops instead of publishing bad numbers.</p>
-<p>Next I am adding a Tableau and Power BI dashboard on the same data, then a small RAG assistant that answers questions from my KPI definitions and cites where each answer came from.</p>
+<p>Two follow-ups sit on top of this data: an <a href="https://github.com/tinagrace389/executive-kpi-dashboard"><b>executive KPI dashboard</b></a> with a weekly business review note, and a small <a href="https://github.com/tinagrace389/ai-analytics-assistant"><b>retrieval assistant</b></a> that answers questions from my KPI definitions and cites where each answer came from.</p>
 <p><!-- replace # with the repo link after publishing -->
 <a href="https://github.com/tinagrace389/retail-pricing-promotions-analytics"><b>Code and README on GitHub</b></a></p>
 </div>
